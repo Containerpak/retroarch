@@ -4,7 +4,7 @@
   "name": "RetroArch",
   "description": "Run emulators, game engines and media cores.",
   "version": "1.22.2",
-  "image": "ghcr.io/containerpak/retroarch@sha256:c4126e118d9faff2896ca300f666f1af16b4227444c6218207abf17c2fb88af5",
+  "image": "ghcr.io/containerpak/retroarch@sha256:0ac9fb8fe7974eeb73636bdaa8a7ece2bbefd65c4d4ad415e98a272297fae427",
   "binaries": [
     "/usr/bin/retroarch"
   ],
